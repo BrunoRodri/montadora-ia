@@ -1,0 +1,21 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Arquivos de credenciais e variáveis de ambiente
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Banco de dados vetorial local (se quiser que seja gerado em tempo de execução)
+# faiss_index/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
